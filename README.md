@@ -1,10 +1,9 @@
 # CritiQ
 
-CritiQ is a decentralized review and feedback application. The project contains:
-
-- `client/` — React + Vite frontend
-- `server/` — Express + MongoDB backend
-- `client/smartcontract/` — smart contract artifacts and related files
+CritiQ is an decentralised web application for handling customer reviews and feedback for products and services. 
+It incentivises the reviewer and prevents them from posting gibberish reviews to maintain authenticity.
+Companies are assisted with LLMs to improve their competition in market. 
+It provides a range of endpoints for managing users, reviews, and validation processes.
 
 ## Prerequisites
 
